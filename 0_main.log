@@ -1,4 +1,4 @@
-This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.12.9)  9 DEC 2026 14:17
+This is XeTeX, Version 3.141592653-2.6-0.999997 (MiKTeX 25.12) (preloaded format=xelatex 2026.12.9)  9 DEC 2026 14:41
 entering extended mode
  restricted \write18 enabled.
  %&-line parsing enabled.
@@ -1478,7 +1478,7 @@ Underfull \hbox (badness 3428) in paragraph at lines 131--131
 
 [2]) [3] (2_referat.tex) (0_main.toc [3
 
-]) (3_intro.tex [4]
+] [4]) (3_intro.tex [5]
 Underfull \hbox (badness 4832) in paragraph at lines 7--8
 []\TU/TimesNewRoman(0)/m/n/14.4 Перспективным подходом является использование п
 оверхностной
@@ -1490,13 +1490,13 @@ Underfull \hbox (badness 2600) in paragraph at lines 7--8
 ь активность со-
  []
 
-[5
+[6
 
-] [6]) (4_chap1.tex [7]
+] [7]) (4_chap1.tex [8]
 Глава 1.
-[8
+[9
 
-] [9] [10] [11]
+] [10] [11] [12]
 Underfull \hbox (badness 10000) in paragraph at lines 72--72
 []|\TU/TimesNewRoman(0)/m/n/14.4 Какая команда
  []
@@ -1606,10 +1606,10 @@ Overfull \hbox (2.11754pt too wide) in paragraph at lines 78--78
 []|\TU/TimesNewRoman(0)/m/n/14.4 Дополнительные
  []
 
-[12] [13] [14]
+[13] [14] [15]
 File: figures/fig_kforce.pdf Graphic file (type pdf)
 <use figures/fig_kforce.pdf>
- [15]
+ [16]
 Underfull \hbox (badness 10000) in paragraph at lines 194--195
 []|\TU/TimesNewRoman(0)/m/n/14.4 Вне 50–80 Н закрыт
  []
@@ -1664,11 +1664,105 @@ Underfull \hbox (badness 10000) in paragraph at lines 196--197
 \TU/TimesNewRoman(0)/m/n/14.4 рым и медленным
  []
 
-[16] [17] [18] [19]) (5_chap2.tex [20]
+[17] [18] [19] [20]) (9_chap_fsm.tex [21]
 Глава 2.
-[21
+[22
 
-] [22]
+]
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+[]\TU/TimesNewRoman(0)/m/n/14.4 Выходы автомата: [] - разрешение электроприво-
+ []
+
+
+Underfull \hbox (badness 6658) in paragraph at lines 36--37
+\TU/TimesNewRoman(0)/m/n/14.4 да, [] - целевое положение, []
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 36--37
+\TU/TimesNewRoman(0)/m/n/14.4 - заданный момент, [] - электромагнитный клапан,
+ []
+
+File: figures/fig_fsm.pdf Graphic file (type pdf)
+<use figures/fig_fsm.pdf>
+[23] [24]
+Underfull \hbox (badness 2617) in paragraph at lines 91--92
+[]\TU/TimesNewRoman(0)/m/n/14.4 В [] копится время удержания разгибания. Перехо
+д в
+ []
+
+
+Underfull \hbox (badness 4024) in paragraph at lines 113--114
+[]\TU/TimesNewRoman(0)/m/n/14.4 В [] контролируется момент тензодатчика. Перехо
+д в
+ []
+
+[25]
+Underfull \hbox (badness 2809) in paragraph at lines 120--121
+[]\TU/TimesNewRoman(0)/m/n/14.4 где $\OML/cmm/m/it/14.4 M$ \TU/TimesNewRoman(0)
+/m/n/14.4 - текущий момент, $\OML/cmm/m/it/14.4 T[]$ \TU/TimesNewRoman(0)/m/n/1
+4.4 - первый порог. Перед переходом
+ []
+
+
+Underfull \hbox (badness 1584) in paragraph at lines 120--121
+[] \TU/TimesNewRoman(0)/m/n/14.4 обнуляется, чтобы максимум в следующем состоян
+ии счи-
+ []
+
+
+Underfull \hbox (badness 3354) in paragraph at lines 149--150
+[]\TU/TimesNewRoman(0)/m/n/14.4 При выполнении условия открывается электромагни
+тный клапан,
+ []
+
+[26]
+Underfull \hbox (badness 2173) in paragraph at lines 178--179
+[]\TU/TimesNewRoman(0)/m/n/14.4 Клапан закрывается, счётчик времени сбрасываетс
+я, ставится код
+ []
+
+[27]
+Underfull \hbox (badness 2781) in paragraph at lines 219--220
+[]\TU/TimesNewRoman(0)/m/n/14.4 Клапан закрывается, и формируется соответствующ
+ий код ошиб-
+ []
+
+[28]
+Underfull \hbox (badness 2961) in paragraph at lines 262--263
+[]\TU/TimesNewRoman(0)/m/n/14.4 Защита движения по наклонной поверхности включа
+ется флагом
+ []
+
+
+Underfull \hbox (badness 1622) in paragraph at lines 262--263
+[]\TU/TimesNewRoman(0)/m/n/14.4 . В ней смотрят знак момента, его изменение, уг
+ло-
+ []
+
+[29]
+Underfull \hbox (badness 3148) in paragraph at lines 278--279
+[]\TU/TimesNewRoman(0)/m/n/14.4 К автомату добавлены распознавание намерения и 
+оценка фазы.
+ []
+
+
+Underfull \hbox (badness 3989) in paragraph at lines 278--279
+\TU/TimesNewRoman(0)/m/n/14.4 Распознавание по нормализованной миограмме даёт ч
+етыре признака:
+ []
+
+
+Underfull \hbox (badness 10000) in paragraph at lines 287--288
+[]\TU/TimesNewRoman(0)/m/n/14.4 Разрешение сгибания строится так же, с [] вмест
+о
+ []
+
+[30]) (5_chap2.tex [31]
+Глава 3.
+[32
+
+] [33]
 Underfull \hbox (badness 10000) in paragraph at lines 64--64
 []|\TU/TimesNewRoman(0)/m/n/14.4 Огибающая
  []
@@ -1733,11 +1827,11 @@ Underfull \hbox (badness 10000) in paragraph at lines 66--67
 \TU/TimesNewRoman(0)/m/n/14.4 мерителя и
  []
 
-[23] [24]) (6_chap3.tex [25] [26]
-Глава 3.
-[27
+[34] [35]) (6_chap3.tex [36] [37]
+Глава 4.
+[38
 
-] [28] [29]
+] [39] [40]
 Underfull \hbox (badness 10000) in paragraph at lines 92--93
 []|\TU/TimesNewRoman(0)/m/n/14.4 Длительность им-
  []
@@ -1772,9 +1866,9 @@ Underfull \hbox (badness 3536) in paragraph at lines 95--96
 []|\TU/TimesNewRoman(0)/m/n/14.4 Протокола и датчи-
  []
 
-) (8_chap4.tex [30]
-Глава 4.
-[31
+) (8_chap4.tex [41]
+Глава 5.
+[42
 
 ]
 Underfull \hbox (badness 5331) in paragraph at lines 32--32
@@ -1791,22 +1885,22 @@ Underfull \hbox (badness 6592) in paragraph at lines 37--37
 []|\TU/TimesNewRoman(0)/m/n/14.4 USART контроллера и разъём
  []
 
-[32]
+[43]
 Underfull \hbox (badness 2932) in paragraph at lines 70--71
 []\TU/TimesNewRoman(0)/m/n/14.4 Функция при этой добавке не меняется: на ведущу
 ю плату по-
  []
 
-) (7_conclusion.tex [33] [34
+) (7_conclusion.tex [44] [45
 
-]) [35] [36
+]) [46] [47
 
 ]
 
 Package caption Warning: Unused \captionsetup[subfigure] on input line 85.
 See the caption package documentation for explanation.
 
-[37]
+[48]
 \tf@toc=\write6
 \openout6 = `0_main.toc'.
 
@@ -1815,29 +1909,19 @@ See the caption package documentation for explanation.
 LaTeX2e <2025-11-01>
 L3 programming layer <2020/03/25>
  ***********
-
-
-LaTeX Warning: Label(s) may have changed. Rerun to get cross-references right.
-
-
-Package rerunfilecheck Warning: File `0_main.out' has changed.
-(rerunfilecheck)                Rerun to get outlines right
-(rerunfilecheck)                or use package `bookmark'.
-
-Package rerunfilecheck Info: Checksums for `0_main.out':
-(rerunfilecheck)             Before: A24B53FAA71BB463ABA79C40D89E473E;8547
-(rerunfilecheck)             After:  419083CBC0BC8A7CF502840C305B7291;8547.
+Package rerunfilecheck Info: File `0_main.out' has not changed.
+(rerunfilecheck)             Checksum: 6D50E7A8E164C5844BF645C2945B9C20;13838.
 Package logreq Info: Writing requests to '0_main.run.xml'.
 \openout1 = `0_main.run.xml'.
 
  ) 
 Here is how much of TeX's memory you used:
- 29278 strings out of 402987
- 560832 string characters out of 5448524
- 1725035 words of memory out of 5000000
- 57646 multiletter control sequences out of 15000+600000
- 630014 words of font info for 79 fonts, out of 8000000 for 9000
+ 29356 strings out of 402987
+ 562057 string characters out of 5448524
+ 1733297 words of memory out of 5000000
+ 57710 multiletter control sequences out of 15000+600000
+ 633448 words of font info for 94 fonts, out of 8000000 for 9000
  1348 hyphenation exceptions out of 8191
  85i,12n,108p,1257b,7902s stack positions out of 10000i,1000n,20000p,200000b,200000s
 
-Output written on 0_main.pdf (38 pages).
+Output written on 0_main.pdf (49 pages).
