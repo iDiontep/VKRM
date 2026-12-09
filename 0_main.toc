@@ -1,0 +1,156 @@
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{Введение}{5}{chapter*.5}%
+\contentsline {chapter}{\chapternumberline {1}Теоретическая часть}{8}{chapter.1}%
+\contentsline {section}{\numberline {1.1}Постановка задач и исходные данные}{8}{section.1.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.2}Состав сигналов узла}{9}{section.1.2}%
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.3}Механический контур по биометрическим датчикам}{9}{section.1.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.4}Поверхностная электромиограмма}{10}{section.1.4}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.5}Прямое управление и распознавание режима}{11}{section.1.5}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.6}Гибридный закон момента}{13}{section.1.6}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.7}Выделение огибающей команды}{18}{section.1.7}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {1.8}Контур, принятый к дальнейшей разработке}{19}{section.1.8}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{\chapternumberline {2}Проектно-конструкторская часть}{21}{chapter.2}%
+\contentsline {section}{\numberline {2.1}Постановка задач и исходные данные}{21}{section.2.1}%
+\contentsline {section}{\numberline {2.2}Канал электромиограммы}{21}{section.2.2}%
+\contentsline {section}{\numberline {2.3}Биометрические каналы}{22}{section.2.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {2.4}Кадр обмена с ведущим устройством}{24}{section.2.4}%
+\contentsline {section}{\numberline {2.5}Состав, переносимый в проверку}{25}{section.2.5}%
+\contentsline {chapter}{\chapternumberline {3}Проверка ролей сигналов}{27}{chapter.3}%
+\contentsline {section}{\numberline {3.1}Постановка задачи}{27}{section.3.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {3.2}Сценарии}{27}{section.3.2}%
+\contentsline {subsection}{\numberline {3.2.1}Ровный шаг}{27}{subsection.3.2.1}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {subsection}{\numberline {3.2.2}Подъём при смене нагрузки}{28}{subsection.3.2.2}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {subsection}{\numberline {3.2.3}Постановка стопы с другим зазором}{28}{subsection.3.2.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {subsection}{\numberline {3.2.4}Порядок записи}{28}{subsection.3.2.4}%
+\contentsline {section}{\numberline {3.3}Расчёт постоянных времени относительно шага}{29}{section.3.3}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {3.4}Чего проверка не закрывает}{30}{section.3.4}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{\chapternumberline {4}Технико-экономическое обоснование}{31}{chapter.4}%
+\contentsline {section}{\numberline {4.1}Постановка задачи}{31}{section.4.1}%
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {4.2}Состав, который закрывает закон}{31}{section.4.2}%
+\contentsline {section}{\numberline {4.3}Ориентир цены модуля съёма}{32}{section.4.3}%
+\contentsline {section}{\numberline {4.4}Носители той же функции}{32}{section.4.4}%
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {section}{\numberline {4.5}Что остаётся вне сметы}{33}{section.4.5}%
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\contentsline {chapter}{Заключение}{34}{chapter*.17}%
+\contentsline {chapter}{Список использованных источников}{36}{section*.20}%
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {english}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 
+\babel@toc {russian}{}\relax 

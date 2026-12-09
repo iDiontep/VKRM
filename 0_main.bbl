@@ -1,0 +1,621 @@
+% $ biblatex auxiliary file $
+% $ biblatex bbl format version 3.3 $
+% Do not modify the above lines!
+%
+% This is an auxiliary file used by the 'biblatex' package.
+% This file may safely be deleted. It will be recreated by
+% biber as required.
+%
+\begingroup
+\makeatletter
+\@ifundefined{ver@biblatex.sty}
+  {\@latex@error
+     {Missing 'biblatex' package}
+     {The bibliography requires the 'biblatex' package.}
+      \aftergroup\endinput}
+  {}
+\endgroup
+
+
+\refsection{0}
+  \datalist[entry]{none/global//global/global/global}
+    \entry{hood2022stair}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=827e06b7437a5b2bb255ed7689d85e4a}{%
+           family={Hood},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=b214259bc41ebace1af83db32ba79c20}{%
+           family={Gabert},
+           familyi={G\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+        {{hash=05e618a2d95041cb74d4cfe6536da6f2}{%
+           family={Lenzi},
+           familyi={L\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{266032bc8957b21c453f538b9ad8f540}
+      \strng{fullhash}{266032bc8957b21c453f538b9ad8f540}
+      \strng{fullhashraw}{266032bc8957b21c453f538b9ad8f540}
+      \strng{bibnamehash}{266032bc8957b21c453f538b9ad8f540}
+      \strng{authorbibnamehash}{266032bc8957b21c453f538b9ad8f540}
+      \strng{authornamehash}{266032bc8957b21c453f538b9ad8f540}
+      \strng{authorfullhash}{266032bc8957b21c453f538b9ad8f540}
+      \strng{authorfullhashraw}{266032bc8957b21c453f538b9ad8f540}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{38}
+      \field{journaltitle}{IEEE Transactions on Robotics}
+      \field{langid}{english}
+      \field{title}{Powered knee and ankle prosthesis with adaptive control enables climbing stairs with different stair heights, cadences, and gait patterns}
+      \field{year}{2022}
+      \field{number}{3}
+      \range{number}{1}
+      \field{pages}{1430\bibrangedash 1441}
+      \range{pages}{12}
+      \field{volume}{38}
+      \range{volume}{1}
+    \endentry
+    \entry{cimolato2022emg}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=daa88f0a342e4abaadb61ddfe54f2ec3}{%
+           family={Cimolato},
+           familyi={C\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c0b759a6cd4c04d2dfb717259b0a004a}{%
+           family={Driessen},
+           familyi={D\bibinitperiod},
+           given={Josephus\bibnamedelimb J.\bibnamedelimi M.},
+           giveni={J\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=f304d79196a1642d602fbc8c739e50e8}{%
+           family={Mattos},
+           familyi={M\bibinitperiod},
+           given={Leonardo\bibnamedelima S.},
+           giveni={L\bibinitperiod\bibinitdelim S\bibinitperiod}}}%
+        {{hash=d408d12ba50e521a406df3b393de520d}{%
+           family={De\bibnamedelima Momi},
+           familyi={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Elena},
+           giveni={E\bibinitperiod}}}%
+        {{hash=e1eadfcce70078be08f18a0bf82792ab}{%
+           family={Laffranchi},
+           familyi={L\bibinitperiod},
+           given={Matteo},
+           giveni={M\bibinitperiod}}}%
+        {{hash=fafa3534a014cc866b8d3061ab28700e}{%
+           family={De\bibnamedelima Michieli},
+           familyi={D\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Lorenzo},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{f5f4ba841ee103c210f7f36ca649ae91}
+      \strng{fullhash}{a842d4b49358b93ee604ea7d308fc705}
+      \strng{fullhashraw}{a842d4b49358b93ee604ea7d308fc705}
+      \strng{bibnamehash}{f5f4ba841ee103c210f7f36ca649ae91}
+      \strng{authorbibnamehash}{f5f4ba841ee103c210f7f36ca649ae91}
+      \strng{authornamehash}{f5f4ba841ee103c210f7f36ca649ae91}
+      \strng{authorfullhash}{a842d4b49358b93ee604ea7d308fc705}
+      \strng{authorfullhashraw}{a842d4b49358b93ee604ea7d308fc705}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{19}
+      \field{journaltitle}{Journal of NeuroEngineering and Rehabilitation}
+      \field{langid}{english}
+      \field{title}{EMG-driven control in lower limb prostheses: a topic-based systematic review}
+      \field{year}{2022}
+      \field{pages}{43}
+      \range{pages}{1}
+      \field{volume}{19}
+      \range{volume}{1}
+    \endentry
+    \entry{epishev2024knee}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=253aae1917d2a636bc7bf7293f02a57d}{%
+           family={Епишев},
+           familyi={Е\bibinitperiod},
+           given={В.\bibnamedelimi В.},
+           giveni={В\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+        {{hash=8b0d41ef9527675e125bf0ddb7ea134c}{%
+           family={Эрлих},
+           familyi={Э\bibinitperiod},
+           given={В.\bibnamedelimi В.},
+           giveni={В\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+        {{hash=4b168e2bf69bbd62265cf0021133909c}{%
+           family={Сапожников},
+           familyi={С\bibinitperiod},
+           given={С.\bibnamedelimi Б.},
+           giveni={С\bibinitperiod\bibinitdelim Б\bibinitperiod}}}%
+        {{hash=449649b40250fe0f85a689aaf7a78495}{%
+           family={Бурнашов},
+           familyi={Б\bibinitperiod},
+           given={Я.\bibnamedelimi В.},
+           giveni={Я\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+      }
+      \strng{namehash}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{fullhash}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{fullhashraw}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{bibnamehash}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{authorbibnamehash}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{authornamehash}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{authorfullhash}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \strng{authorfullhashraw}{11803cd7f62e3154ba1fc1b7b569bd08}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{24}
+      \field{journaltitle}{Человек. Спорт. Медицина}
+      \field{langid}{russian}
+      \field{title}{Анализ перспективных направлений в проектировании протезов коленного сустава нового поколения}
+      \field{year}{2024}
+      \field{number}{2}
+      \range{number}{1}
+      \field{volume}{24}
+      \range{volume}{1}
+    \endentry
+    \entry{fleming2021myoelectric}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=56928f110e0433d84695500c3ceb5dc5}{%
+           family={Fleming},
+           familyi={F\bibinitperiod},
+           given={A.},
+           giveni={A\bibinitperiod}}}%
+        {{hash=c596ee421078dfa72315a4e38e9a5a9c}{%
+           family={Stafford},
+           familyi={S\bibinitperiod},
+           given={N.},
+           giveni={N\bibinitperiod}}}%
+        {{hash=6d4d76d3dacb90eb76d32a306c6c87fd}{%
+           family={Huang},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{3cff3acd5107a78571808597979d3c01}
+      \strng{fullhash}{3cff3acd5107a78571808597979d3c01}
+      \strng{fullhashraw}{3cff3acd5107a78571808597979d3c01}
+      \strng{bibnamehash}{3cff3acd5107a78571808597979d3c01}
+      \strng{authorbibnamehash}{3cff3acd5107a78571808597979d3c01}
+      \strng{authornamehash}{3cff3acd5107a78571808597979d3c01}
+      \strng{authorfullhash}{3cff3acd5107a78571808597979d3c01}
+      \strng{authorfullhashraw}{3cff3acd5107a78571808597979d3c01}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{18}
+      \field{journaltitle}{Journal of Neural Engineering}
+      \field{langid}{english}
+      \field{title}{Myoelectric control of robotic lower limb prostheses: a review of electromyography interfaces, control paradigms, challenges and future directions}
+      \field{year}{2021}
+      \field{number}{4}
+      \range{number}{1}
+      \field{pages}{041004}
+      \range{pages}{1}
+      \field{volume}{18}
+      \range{volume}{1}
+    \endentry
+    \entry{mazon2022imu}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=c534ece07ff9dab39f0b526d0993f529}{%
+           family={Marcos\bibnamedelima Mazon},
+           familyi={M\bibinitperiod\bibinitdelim M\bibinitperiod},
+           given={Daniel},
+           giveni={D\bibinitperiod}}}%
+        {{hash=d4b277419e8e0fb75ba61c711505bda3}{%
+           family={Groefsema},
+           familyi={G\bibinitperiod},
+           given={Marc},
+           giveni={M\bibinitperiod}}}%
+        {{hash=57d034c5f5814c3c71bda9a1d964f55f}{%
+           family={Schomaker},
+           familyi={S\bibinitperiod},
+           given={Lambert\bibnamedelimb R.\bibnamedelimi B.},
+           giveni={L\bibinitperiod\bibinitdelim R\bibinitperiod\bibinitdelim B\bibinitperiod}}}%
+        {{hash=1281b484cad703ea399d0fe84829b54f}{%
+           family={Carloni},
+           familyi={C\bibinitperiod},
+           given={Raffaella},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{fullhash}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{fullhashraw}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{bibnamehash}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{authorbibnamehash}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{authornamehash}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{authorfullhash}{b439db341ef574d298bfcd5e5071cf85}
+      \strng{authorfullhashraw}{b439db341ef574d298bfcd5e5071cf85}
+      \field{sortinit}{5}
+      \field{sortinithash}{20e9b4b0b173788c5dace24730f47d8c}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{22}
+      \field{journaltitle}{Sensors}
+      \field{langid}{english}
+      \field{title}{IMU-Based Classification of Locomotion Modes, Transitions, and Gait Phases with Convolutional Recurrent Neural Networks}
+      \field{year}{2022}
+      \field{number}{22}
+      \range{number}{1}
+      \field{pages}{8871}
+      \range{pages}{1}
+      \field{volume}{22}
+      \range{volume}{1}
+    \endentry
+    \entry{burov2022stumble}{article}{}{}
+      \name{author}{5}{}{%
+        {{hash=a3c6abb1ff09e835dd92c1dcf1edd19b}{%
+           family={Буров},
+           familyi={Б\bibinitperiod},
+           given={Г.\bibnamedelimi Н.},
+           giveni={Г\bibinitperiod\bibinitdelim Н\bibinitperiod}}}%
+        {{hash=c5cf029922a6fd54e72a02231d997629}{%
+           family={Белянин},
+           familyi={Б\bibinitperiod},
+           given={О.\bibnamedelimi Л.},
+           giveni={О\bibinitperiod\bibinitdelim Л\bibinitperiod}}}%
+        {{hash=d66f35cde8c16cbb4f6bb146d0e730b3}{%
+           family={Черникова},
+           familyi={Ч\bibinitperiod},
+           given={М.\bibnamedelimi В.},
+           giveni={М\bibinitperiod\bibinitdelim В\bibinitperiod}}}%
+        {{hash=237cb0aad8bfc6216609fdca19e77d2a}{%
+           family={Большаков},
+           familyi={Б\bibinitperiod},
+           given={В.\bibnamedelimi А.},
+           giveni={В\bibinitperiod\bibinitdelim А\bibinitperiod}}}%
+        {{hash=f57a5c8217c258f39381bab0db6df131}{%
+           family={Дробаха},
+           familyi={Д\bibinitperiod},
+           given={А.\bibnamedelimi С.},
+           giveni={А\bibinitperiod\bibinitdelim С\bibinitperiod}}}%
+      }
+      \strng{namehash}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{fullhash}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{fullhashraw}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{bibnamehash}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{authorbibnamehash}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{authornamehash}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{authorfullhash}{4471c8b17ad14307e43158a7a018f8c5}
+      \strng{authorfullhashraw}{4471c8b17ad14307e43158a7a018f8c5}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Вестник медицинского института РЕАВИЗ}
+      \field{langid}{russian}
+      \field{title}{К вопросу формирования подкосоустойчивости в протезе бедра}
+      \field{year}{2022}
+      \field{number}{5}
+      \range{number}{1}
+    \endentry
+    \entry{barberi2023emg}{article}{}{}
+      \name{author}{8}{}{%
+        {{hash=be6ddad0ed91b23a4731ba8327ea0dd8}{%
+           family={Barberi},
+           familyi={B\bibinitperiod},
+           given={Federica},
+           giveni={F\bibinitperiod}}}%
+        {{hash=5a60667b2c9856ca176f10f2e0f77ead}{%
+           family={Iberite},
+           familyi={I\bibinitperiod},
+           given={Francesco},
+           giveni={F\bibinitperiod}}}%
+        {{hash=b4b6d35a2518c04d483b50ba0fa1eda9}{%
+           family={Anselmino},
+           familyi={A\bibinitperiod},
+           given={Eugenio},
+           giveni={E\bibinitperiod}}}%
+        {{hash=299c6978abc8e85a5d2e7bd36bd6ab97}{%
+           family={Randi},
+           familyi={R\bibinitperiod},
+           given={Pericle},
+           giveni={P\bibinitperiod}}}%
+        {{hash=4f3cd1c0ca5ebfd02013d10a3fc272bc}{%
+           family={Sacchetti},
+           familyi={S\bibinitperiod},
+           given={Rinaldo},
+           giveni={R\bibinitperiod}}}%
+        {{hash=41faf32dae1fdba230db815a0c45a440}{%
+           family={Gruppioni},
+           familyi={G\bibinitperiod},
+           given={Emanuele},
+           giveni={E\bibinitperiod}}}%
+        {{hash=59aedd2a09f61140df4278e92d0e0cfe}{%
+           family={Mazzoni},
+           familyi={M\bibinitperiod},
+           given={Alberto},
+           giveni={A\bibinitperiod}}}%
+        {{hash=497b4d26ccf57c6556c4abf78d497e0c}{%
+           family={Micera},
+           familyi={M\bibinitperiod},
+           given={Silvestro},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{c1e9b9a925175b2af61f4ebf6c7f20e6}
+      \strng{fullhash}{2ddfbdb0eb2e6a5cf3c60038de206894}
+      \strng{fullhashraw}{2ddfbdb0eb2e6a5cf3c60038de206894}
+      \strng{bibnamehash}{c1e9b9a925175b2af61f4ebf6c7f20e6}
+      \strng{authorbibnamehash}{c1e9b9a925175b2af61f4ebf6c7f20e6}
+      \strng{authornamehash}{c1e9b9a925175b2af61f4ebf6c7f20e6}
+      \strng{authorfullhash}{2ddfbdb0eb2e6a5cf3c60038de206894}
+      \strng{authorfullhashraw}{2ddfbdb0eb2e6a5cf3c60038de206894}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{20}
+      \field{journaltitle}{Journal of Neural Engineering}
+      \field{langid}{english}
+      \field{title}{Early decoding of walking tasks with minimal set of EMG channels}
+      \field{year}{2023}
+      \field{number}{2}
+      \range{number}{1}
+      \field{pages}{026038}
+      \range{pages}{1}
+      \field{volume}{20}
+      \range{volume}{1}
+    \endentry
+    \entry{hunt2021shared}{article}{}{}
+      \name{author}{3}{}{%
+        {{hash=3af94c5d5c0e052a576d8a07f0a44ba9}{%
+           family={Hunt},
+           familyi={H\bibinitperiod},
+           given={G.\bibnamedelimi R.},
+           giveni={G\bibinitperiod\bibinitdelim R\bibinitperiod}}}%
+        {{hash=827e06b7437a5b2bb255ed7689d85e4a}{%
+           family={Hood},
+           familyi={H\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=05e618a2d95041cb74d4cfe6536da6f2}{%
+           family={Lenzi},
+           familyi={L\bibinitperiod},
+           given={T.},
+           giveni={T\bibinitperiod}}}%
+      }
+      \strng{namehash}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{fullhash}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{fullhashraw}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{bibnamehash}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{authorbibnamehash}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{authornamehash}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{authorfullhash}{1d51940af6bdbb6fedadec70f082c2f0}
+      \strng{authorfullhashraw}{1d51940af6bdbb6fedadec70f082c2f0}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{2}
+      \field{journaltitle}{IEEE Open Journal of Engineering in Medicine and Biology}
+      \field{langid}{english}
+      \field{title}{Stand-up, squat, lunge, and walk with a robotic knee and ankle prosthesis under shared neural control}
+      \field{year}{2021}
+      \field{pages}{267\bibrangedash 277}
+      \range{pages}{11}
+      \field{volume}{2}
+      \range{volume}{1}
+    \endentry
+    \entry{henderson2023tmr}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=7c53b03faf0bd36e15464f83b71c132a}{%
+           family={Henderson},
+           familyi={H\bibinitperiod},
+           given={Joshua\bibnamedelima T.},
+           giveni={J\bibinitperiod\bibinitdelim T\bibinitperiod}}}%
+        {{hash=9bcf01bacff35b401fb8f84f3459abc8}{%
+           family={Koenig},
+           familyi={K\bibinitperiod},
+           given={Zachary\bibnamedelima A.},
+           giveni={Z\bibinitperiod\bibinitdelim A\bibinitperiod}}}%
+        {{hash=46ed36e13e5e62a965e4576d8ffdbade}{%
+           family={Climov},
+           familyi={C\bibinitperiod},
+           given={Mihail},
+           giveni={M\bibinitperiod}}}%
+        {{hash=c5d31be33132ec83af41b60fc95ba457}{%
+           family={Gelman},
+           familyi={G\bibinitperiod},
+           given={Jack},
+           giveni={J\bibinitperiod}}}%
+      }
+      \strng{namehash}{b9403707bcc236f9a68b4882032e2176}
+      \strng{fullhash}{b9403707bcc236f9a68b4882032e2176}
+      \strng{fullhashraw}{b9403707bcc236f9a68b4882032e2176}
+      \strng{bibnamehash}{b9403707bcc236f9a68b4882032e2176}
+      \strng{authorbibnamehash}{b9403707bcc236f9a68b4882032e2176}
+      \strng{authornamehash}{b9403707bcc236f9a68b4882032e2176}
+      \strng{authorfullhash}{b9403707bcc236f9a68b4882032e2176}
+      \strng{authorfullhashraw}{b9403707bcc236f9a68b4882032e2176}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{11}
+      \field{journaltitle}{Plastic and Reconstructive Surgery -- Global Open}
+      \field{langid}{english}
+      \field{title}{Demystifying Targeted Muscle Reinnervation: A Systematic Review of Nerve Transfers for the Lower Extremity}
+      \field{year}{2023}
+      \field{number}{3}
+      \range{number}{1}
+      \field{pages}{e4894}
+      \range{pages}{-1}
+      \field{volume}{11}
+      \range{volume}{1}
+    \endentry
+    \entry{cortino2022stair}{inproceedings}{}{}
+      \name{author}{4}{}{%
+        {{hash=1b33d21f2324e87cc0ff2bec894012cb}{%
+           family={Cortino},
+           familyi={C\bibinitperiod},
+           given={Ross\bibnamedelima J.},
+           giveni={R\bibinitperiod\bibinitdelim J\bibinitperiod}}}%
+        {{hash=edac92ea2ee591bbf036f19ae2957dfd}{%
+           family={Bolívar-Nieto},
+           familyi={B\bibinithyphendelim N\bibinitperiod},
+           given={Edgar},
+           giveni={E\bibinitperiod}}}%
+        {{hash=745af4af4c50f3236aadb1b5349b7d07}{%
+           family={Best},
+           familyi={B\bibinitperiod},
+           given={T.\bibnamedelimi Kevin},
+           giveni={T\bibinitperiod\bibinitdelim K\bibinitperiod}}}%
+        {{hash=eea19935e57e6eec2bcbcd89cfb76419}{%
+           family={Gregg},
+           familyi={G\bibinitperiod},
+           given={Robert\bibnamedelima D.},
+           giveni={R\bibinitperiod\bibinitdelim D\bibinitperiod}}}%
+      }
+      \strng{namehash}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{fullhash}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{fullhashraw}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{bibnamehash}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{authorbibnamehash}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{authornamehash}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{authorfullhash}{2a6728c672c160a83c2b6b8d5a892942}
+      \strng{authorfullhashraw}{2a6728c672c160a83c2b6b8d5a892942}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{IEEE International Conference on Robotics and Automation (ICRA)}
+      \field{langid}{english}
+      \field{title}{Stair Ascent Phase-Variable Control of a Powered Knee-Ankle Prosthesis}
+      \field{year}{2022}
+      \field{pages}{5673\bibrangedash 5678}
+      \range{pages}{6}
+    \endentry
+    \entry{creveling2023stair}{inproceedings}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=84ba4777d87dd019560a83ee6412f21a}{%
+           family={Creveling},
+           familyi={C\bibinitperiod},
+           given={S.},
+           giveni={S\bibinitperiod}}}%
+        {{hash=9a488038ad402097ad525997ef2e203a}{%
+           family={Cowan},
+           familyi={C\bibinitperiod},
+           given={M.},
+           giveni={M\bibinitperiod}}}%
+        {{hash=4514a15e89ab593ff2dc4ac4a60d96db}{%
+           family={Sullivan},
+           familyi={S\bibinitperiod},
+           given={L.\bibnamedelimi M.},
+           giveni={L\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \list{location}{1}{%
+        {Detroit}%
+      }
+      \strng{namehash}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{fullhash}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{fullhashraw}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{bibnamehash}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{authorbibnamehash}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{authornamehash}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{authorfullhash}{84de0408e08209ab9f6281c4dd03b2a0}
+      \strng{authorfullhashraw}{84de0408e08209ab9f6281c4dd03b2a0}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{booktitle}{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}
+      \field{langid}{english}
+      \field{title}{Volitional EMG control enables stair climbing with a robotic powered knee prosthesis}
+      \field{year}{2023}
+      \field{pages}{2152\bibrangedash 2157}
+      \range{pages}{6}
+    \endentry
+    \entry{murray2022sono}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{3}{}{%
+        {{hash=07d3ad0d84a53df9bfd1597ad047aa42}{%
+           family={Murray},
+           familyi={M\bibinitperiod},
+           given={R.},
+           giveni={R\bibinitperiod}}}%
+        {{hash=3ad0f61d612fc6534b0101e14db6331c}{%
+           family={Mendez},
+           familyi={M\bibinitperiod},
+           given={J.},
+           giveni={J\bibinitperiod}}}%
+        {{hash=b214259bc41ebace1af83db32ba79c20}{%
+           family={Gabert},
+           familyi={G\bibinitperiod},
+           given={L.},
+           giveni={L\bibinitperiod}}}%
+      }
+      \strng{namehash}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{fullhash}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{fullhashraw}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{bibnamehash}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{authorbibnamehash}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{authornamehash}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{authorfullhash}{11d1f40f2987ccbac47aa2929c0841d3}
+      \strng{authorfullhashraw}{11d1f40f2987ccbac47aa2929c0841d3}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{22}
+      \field{journaltitle}{Sensors}
+      \field{langid}{english}
+      \field{title}{Ambulation mode classification of individuals with transfemoral amputation through A-mode sonomyography and convolutional neural networks}
+      \field{year}{2022}
+      \field{number}{23}
+      \range{number}{1}
+      \field{pages}{9350}
+      \range{pages}{1}
+      \field{volume}{22}
+      \range{volume}{1}
+    \endentry
+    \entry{ionin2026hybrid}{online}{}{}
+      \name{author}{1}{}{%
+        {{hash=902d8de10a979d04ccf0561ca7c4491d}{%
+           family={Ионин},
+           familyi={И\bibinitperiod},
+           given={Д.\bibnamedelimi А.},
+           giveni={Д\bibinitperiod\bibinitdelim А\bibinitperiod}}}%
+      }
+      \strng{namehash}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{fullhash}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{fullhashraw}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{bibnamehash}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{authorbibnamehash}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{authornamehash}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{authorfullhash}{902d8de10a979d04ccf0561ca7c4491d}
+      \strng{authorfullhashraw}{902d8de10a979d04ccf0561ca7c4491d}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{langid}{russian}
+      \field{title}{Гибридный сигнал силового коленного модуля при подъёме по лестнице}
+      \field{urlday}{9}
+      \field{urlmonth}{12}
+      \field{urlyear}{2026}
+      \field{year}{2026}
+      \field{urldateera}{ce}
+      \verb{urlraw}
+      \verb https://www.elibrary.ru/item.asp?id=91824914
+      \endverb
+      \verb{url}
+      \verb https://www.elibrary.ru/item.asp?id=91824914
+      \endverb
+    \endentry
+  \enddatalist
+\endrefsection
+\endinput
+
