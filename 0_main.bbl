@@ -252,6 +252,276 @@
       \field{volume}{22}
       \range{volume}{1}
     \endentry
+    \entry{kaura2024muscle}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=bedde1a449b89710432a05e5a629dde0}{%
+           family={Kaura},
+           familyi={K\bibinitperiod},
+           given={V.},
+           giveni={V\bibinitperiod}}}%
+        {{hash=808771d07883a3f2b6fff22addb9c8db}{%
+           family={Hopkins},
+           familyi={H\bibinitperiod},
+           given={P.\bibnamedelimi M.},
+           giveni={P\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{ae200ae6316992fce622573e8081fa23}
+      \strng{fullhash}{ae200ae6316992fce622573e8081fa23}
+      \strng{fullhashraw}{ae200ae6316992fce622573e8081fa23}
+      \strng{bibnamehash}{ae200ae6316992fce622573e8081fa23}
+      \strng{authorbibnamehash}{ae200ae6316992fce622573e8081fa23}
+      \strng{authornamehash}{ae200ae6316992fce622573e8081fa23}
+      \strng{authorfullhash}{ae200ae6316992fce622573e8081fa23}
+      \strng{authorfullhashraw}{ae200ae6316992fce622573e8081fa23}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{24}
+      \field{journaltitle}{BJA Education}
+      \field{langid}{english}
+      \field{title}{Recent advances in skeletal muscle physiology}
+      \field{year}{2024}
+      \field{number}{3}
+      \range{number}{1}
+      \field{pages}{84\bibrangedash 90}
+      \range{pages}{7}
+      \field{volume}{24}
+      \range{volume}{1}
+      \verb{doi}
+      \verb 10.1016/j.bjae.2023.12.003
+      \endverb
+    \endentry
+    \entry{dick2024force}{article}{}{}
+      \true{moreauthor}
+      \true{morelabelname}
+      \name{author}{4}{}{%
+        {{hash=615a4eeb3b98462f187e2ab152fb78c5}{%
+           family={Dick},
+           familyi={D\bibinitperiod},
+           given={Taylor\bibnamedelimb J.\bibnamedelimi M.},
+           giveni={T\bibinitperiod\bibinitdelim J\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=659c0d49f87d8a8ecf7045de7f50b3d6}{%
+           family={Tucker},
+           familyi={T\bibinitperiod},
+           given={Kylie},
+           giveni={K\bibinitperiod}}}%
+        {{hash=c970db6c9313038cf6b27b789a58547a}{%
+           family={Hug},
+           familyi={H\bibinitperiod},
+           given={François},
+           giveni={F\bibinitperiod}}}%
+        {{hash=735107cd66b3e4100f0515daa0f03826}{%
+           family={Besomi},
+           familyi={B\bibinitperiod},
+           given={Manuela},
+           giveni={M\bibinitperiod}}}%
+      }
+      \strng{namehash}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{fullhash}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{fullhashraw}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{bibnamehash}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{authorbibnamehash}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{authornamehash}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{authorfullhash}{735a62c0b289a1604edd94b2984f06cc}
+      \strng{authorfullhashraw}{735a62c0b289a1604edd94b2984f06cc}
+      \field{sortinit}{7}
+      \field{sortinithash}{108d0be1b1bee9773a1173443802c0a3}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{79}
+      \field{journaltitle}{Journal of Electromyography and Kinesiology}
+      \field{langid}{english}
+      \field{title}{Consensus for experimental design in electromyography ({CEDE}) project: Application of {EMG} to estimate muscle force}
+      \field{year}{2024}
+      \field{pages}{102910}
+      \range{pages}{1}
+      \field{volume}{79}
+      \range{volume}{1}
+      \verb{doi}
+      \verb 10.1016/j.jelekin.2024.102910
+      \endverb
+    \endentry
+    \entry{campanini2022semg}{article}{}{}
+      \name{author}{6}{}{%
+        {{hash=087e0f05e7f560b0c826fc6b91df19a5}{%
+           family={Campanini},
+           familyi={C\bibinitperiod},
+           given={Isabella},
+           giveni={I\bibinitperiod}}}%
+        {{hash=9e0f74aac61832d7cec3da9118c319e6}{%
+           family={Merlo},
+           familyi={M\bibinitperiod},
+           given={Andrea},
+           giveni={A\bibinitperiod}}}%
+        {{hash=1f38673059d0d0e565a43d9e6ac10aff}{%
+           family={Disselhorst-Klug},
+           familyi={D\bibinithyphendelim K\bibinitperiod},
+           given={Catherine},
+           giveni={C\bibinitperiod}}}%
+        {{hash=c372a5e787c9349928feb2a26e0a04d0}{%
+           family={Mesin},
+           familyi={M\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod}}}%
+        {{hash=120bcaeee896c5d32a809dce70d4f10a}{%
+           family={Muceli},
+           familyi={M\bibinitperiod},
+           given={Silvia},
+           giveni={S\bibinitperiod}}}%
+        {{hash=e09dccbc246dde2988300838f5e0042d}{%
+           family={Merletti},
+           familyi={M\bibinitperiod},
+           given={Roberto},
+           giveni={R\bibinitperiod}}}%
+      }
+      \strng{namehash}{f9f6d0861557c530ad4e148c9195a676}
+      \strng{fullhash}{68afdb89f7e85a8f53a2e2fea2c1d9bf}
+      \strng{fullhashraw}{68afdb89f7e85a8f53a2e2fea2c1d9bf}
+      \strng{bibnamehash}{f9f6d0861557c530ad4e148c9195a676}
+      \strng{authorbibnamehash}{f9f6d0861557c530ad4e148c9195a676}
+      \strng{authornamehash}{f9f6d0861557c530ad4e148c9195a676}
+      \strng{authorfullhash}{68afdb89f7e85a8f53a2e2fea2c1d9bf}
+      \strng{authorfullhashraw}{68afdb89f7e85a8f53a2e2fea2c1d9bf}
+      \field{sortinit}{8}
+      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{22}
+      \field{journaltitle}{Sensors}
+      \field{langid}{english}
+      \field{title}{Fundamental Concepts of Bipolar and High-Density Surface {EMG} Understanding and Teaching for Clinical, Occupational, and Sport Applications: Origin, Detection, and Main Errors}
+      \field{year}{2022}
+      \field{number}{11}
+      \range{number}{1}
+      \field{pages}{4150}
+      \range{pages}{1}
+      \field{volume}{22}
+      \range{volume}{1}
+      \verb{doi}
+      \verb 10.3390/s22114150
+      \endverb
+    \endentry
+    \entry{caillet2024drive}{article}{}{}
+      \name{author}{4}{}{%
+        {{hash=f488cd89f3c8c9a382db70d2ee13938e}{%
+           family={Caillet},
+           familyi={C\bibinitperiod},
+           given={Arnault\bibnamedelima H.},
+           giveni={A\bibinitperiod\bibinitdelim H\bibinitperiod}}}%
+        {{hash=4704c95000717c2e177f06d1391a2405}{%
+           family={Phillips},
+           familyi={P\bibinitperiod},
+           given={Andrew\bibnamedelimb T.\bibnamedelimi M.},
+           giveni={A\bibinitperiod\bibinitdelim T\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+        {{hash=bbb7d92449c9c455d0cd6ff9e490b63a}{%
+           family={Modenese},
+           familyi={M\bibinitperiod},
+           given={Luca},
+           giveni={L\bibinitperiod}}}%
+        {{hash=6d54cc7049c27dd477c5b429e76778ea}{%
+           family={Farina},
+           familyi={F\bibinitperiod},
+           given={Dario},
+           giveni={D\bibinitperiod}}}%
+      }
+      \strng{namehash}{46182813bf12bcf14fe34a1787596fec}
+      \strng{fullhash}{46182813bf12bcf14fe34a1787596fec}
+      \strng{fullhashraw}{46182813bf12bcf14fe34a1787596fec}
+      \strng{bibnamehash}{46182813bf12bcf14fe34a1787596fec}
+      \strng{authorbibnamehash}{46182813bf12bcf14fe34a1787596fec}
+      \strng{authornamehash}{46182813bf12bcf14fe34a1787596fec}
+      \strng{authorfullhash}{46182813bf12bcf14fe34a1787596fec}
+      \strng{authorfullhashraw}{46182813bf12bcf14fe34a1787596fec}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{journaltitle}{Journal of Electromyography and Kinesiology}
+      \field{langid}{english}
+      \field{title}{{NeuroMechanics}: Electrophysiological and computational methods to accurately estimate the neural drive to muscles in humans in vivo}
+      \field{year}{2024}
+      \field{pages}{102873}
+      \range{pages}{1}
+      \verb{doi}
+      \verb 10.1016/j.jelekin.2024.102873
+      \endverb
+    \endentry
+    \entry{farina2024adrian}{article}{}{}
+      \name{author}{2}{}{%
+        {{hash=6d54cc7049c27dd477c5b429e76778ea}{%
+           family={Farina},
+           familyi={F\bibinitperiod},
+           given={Dario},
+           giveni={D\bibinitperiod}}}%
+        {{hash=e7ac889b316f53237b00d41b844b11da}{%
+           family={Gandevia},
+           familyi={G\bibinitperiod},
+           given={Simon},
+           giveni={S\bibinitperiod}}}%
+      }
+      \strng{namehash}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{fullhash}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{fullhashraw}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{bibnamehash}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{authorbibnamehash}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{authornamehash}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{authorfullhash}{5b1f37cf21c4c428a3eea14d0824043e}
+      \strng{authorfullhashraw}{5b1f37cf21c4c428a3eea14d0824043e}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{602}
+      \field{journaltitle}{The Journal of Physiology}
+      \field{langid}{english}
+      \field{title}{The neural control of movement: a century of in vivo motor unit recordings is the legacy of {Adrian} and {Bronk}}
+      \field{year}{2024}
+      \field{number}{2}
+      \range{number}{1}
+      \field{pages}{281\bibrangedash 295}
+      \range{pages}{15}
+      \field{volume}{602}
+      \range{volume}{1}
+      \verb{doi}
+      \verb 10.1113/JP285319
+      \endverb
+    \endentry
+    \entry{sena2026emg}{article}{}{}
+      \name{author}{1}{}{%
+        {{hash=85d4066fe407c4820c0c6aaaaa06faf8}{%
+           family={Sena},
+           familyi={S\bibinitperiod},
+           given={Cristina\bibnamedelima M.},
+           giveni={C\bibinitperiod\bibinitdelim M\bibinitperiod}}}%
+      }
+      \strng{namehash}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{fullhash}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{fullhashraw}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{bibnamehash}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{authorbibnamehash}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{authornamehash}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{authorfullhash}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \strng{authorfullhashraw}{85d4066fe407c4820c0c6aaaaa06faf8}
+      \field{sortinit}{1}
+      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{labelnamesource}{author}
+      \field{labeltitlesource}{title}
+      \field{internalsortvolume}{50}
+      \field{journaltitle}{Advances in Physiology Education}
+      \field{langid}{english}
+      \field{title}{Integrating electromyography into the physiology curriculum}
+      \field{year}{2026}
+      \field{number}{1}
+      \range{number}{1}
+      \field{pages}{261\bibrangedash 279}
+      \range{pages}{19}
+      \field{volume}{50}
+      \range{volume}{1}
+      \verb{doi}
+      \verb 10.1152/advan.00237.2024
+      \endverb
+    \endentry
     \entry{burov2022stumble}{article}{}{}
       \name{author}{5}{}{%
         {{hash=a3c6abb1ff09e835dd92c1dcf1edd19b}{%
@@ -288,8 +558,8 @@
       \strng{authornamehash}{4471c8b17ad14307e43158a7a018f8c5}
       \strng{authorfullhash}{4471c8b17ad14307e43158a7a018f8c5}
       \strng{authorfullhashraw}{4471c8b17ad14307e43158a7a018f8c5}
-      \field{sortinit}{8}
-      \field{sortinithash}{a231b008ebf0ecbe0b4d96dcc159445f}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{journaltitle}{Вестник медицинского института РЕАВИЗ}
@@ -350,8 +620,8 @@
       \strng{authornamehash}{c1e9b9a925175b2af61f4ebf6c7f20e6}
       \strng{authorfullhash}{2ddfbdb0eb2e6a5cf3c60038de206894}
       \strng{authorfullhashraw}{2ddfbdb0eb2e6a5cf3c60038de206894}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{internalsortvolume}{20}
@@ -392,8 +662,8 @@
       \strng{authornamehash}{1d51940af6bdbb6fedadec70f082c2f0}
       \strng{authorfullhash}{1d51940af6bdbb6fedadec70f082c2f0}
       \strng{authorfullhashraw}{1d51940af6bdbb6fedadec70f082c2f0}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{internalsortvolume}{2}
@@ -437,8 +707,8 @@
       \strng{authornamehash}{b9403707bcc236f9a68b4882032e2176}
       \strng{authorfullhash}{b9403707bcc236f9a68b4882032e2176}
       \strng{authorfullhashraw}{b9403707bcc236f9a68b4882032e2176}
-      \field{sortinit}{1}
-      \field{sortinithash}{4f6aaa89bab872aa0999fec09ff8e98a}
+      \field{sortinit}{2}
+      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{internalsortvolume}{11}
@@ -484,8 +754,8 @@
       \strng{authornamehash}{2a6728c672c160a83c2b6b8d5a892942}
       \strng{authorfullhash}{2a6728c672c160a83c2b6b8d5a892942}
       \strng{authorfullhashraw}{2a6728c672c160a83c2b6b8d5a892942}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{3}
+      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{IEEE International Conference on Robotics and Automation (ICRA)}
@@ -526,8 +796,8 @@
       \strng{authornamehash}{84de0408e08209ab9f6281c4dd03b2a0}
       \strng{authorfullhash}{84de0408e08209ab9f6281c4dd03b2a0}
       \strng{authorfullhashraw}{84de0408e08209ab9f6281c4dd03b2a0}
-      \field{sortinit}{2}
-      \field{sortinithash}{8b555b3791beccb63322c22f3320aa9a}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{booktitle}{IEEE/RSJ International Conference on Intelligent Robots and Systems (IROS)}
@@ -565,8 +835,8 @@
       \strng{authornamehash}{11d1f40f2987ccbac47aa2929c0841d3}
       \strng{authorfullhash}{11d1f40f2987ccbac47aa2929c0841d3}
       \strng{authorfullhashraw}{11d1f40f2987ccbac47aa2929c0841d3}
-      \field{sortinit}{3}
-      \field{sortinithash}{ad6fe7482ffbd7b9f99c9e8b5dccd3d7}
+      \field{sortinit}{4}
+      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{internalsortvolume}{22}
@@ -597,8 +867,8 @@
       \strng{authornamehash}{902d8de10a979d04ccf0561ca7c4491d}
       \strng{authorfullhash}{902d8de10a979d04ccf0561ca7c4491d}
       \strng{authorfullhashraw}{902d8de10a979d04ccf0561ca7c4491d}
-      \field{sortinit}{4}
-      \field{sortinithash}{9381316451d1b9788675a07e972a12a7}
+      \field{sortinit}{6}
+      \field{sortinithash}{b33bc299efb3c36abec520a4c896a66d}
       \field{labelnamesource}{author}
       \field{labeltitlesource}{title}
       \field{langid}{russian}

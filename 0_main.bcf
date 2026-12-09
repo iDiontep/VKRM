@@ -3549,49 +3549,65 @@
     <bcf:citekey order="3" intorder="1">epishev2024knee</bcf:citekey>
     <bcf:citekey order="4" intorder="1">fleming2021myoelectric</bcf:citekey>
     <bcf:citekey order="5" intorder="1">mazon2022imu</bcf:citekey>
-    <bcf:citekey order="6" intorder="1">hood2022stair</bcf:citekey>
-    <bcf:citekey order="7" intorder="1">mazon2022imu</bcf:citekey>
-    <bcf:citekey order="8" intorder="1">burov2022stumble</bcf:citekey>
-    <bcf:citekey order="9" intorder="1">fleming2021myoelectric</bcf:citekey>
-    <bcf:citekey order="10" intorder="1">barberi2023emg</bcf:citekey>
-    <bcf:citekey order="11" intorder="1">cimolato2022emg</bcf:citekey>
-    <bcf:citekey order="12" intorder="1">hunt2021shared</bcf:citekey>
-    <bcf:citekey order="13" intorder="1">henderson2023tmr</bcf:citekey>
-    <bcf:citekey order="14" intorder="1">barberi2023emg</bcf:citekey>
-    <bcf:citekey order="15" intorder="1">hood2022stair</bcf:citekey>
-    <bcf:citekey order="16" intorder="1">mazon2022imu</bcf:citekey>
-    <bcf:citekey order="17" intorder="1">hunt2021shared</bcf:citekey>
-    <bcf:citekey order="18" intorder="1">barberi2023emg</bcf:citekey>
-    <bcf:citekey order="19" intorder="1">henderson2023tmr</bcf:citekey>
-    <bcf:citekey order="20" intorder="1">cortino2022stair</bcf:citekey>
-    <bcf:citekey order="21" intorder="1">hood2022stair</bcf:citekey>
+    <bcf:citekey order="6" intorder="1">kaura2024muscle</bcf:citekey>
+    <bcf:citekey order="7" intorder="1">dick2024force</bcf:citekey>
+    <bcf:citekey order="8" intorder="1">campanini2022semg</bcf:citekey>
+    <bcf:citekey order="9" intorder="1">campanini2022semg</bcf:citekey>
+    <bcf:citekey order="10" intorder="1">campanini2022semg</bcf:citekey>
+    <bcf:citekey order="11" intorder="1">campanini2022semg</bcf:citekey>
+    <bcf:citekey order="12" intorder="1">campanini2022semg</bcf:citekey>
+    <bcf:citekey order="13" intorder="1">caillet2024drive</bcf:citekey>
+    <bcf:citekey order="14" intorder="1">farina2024adrian</bcf:citekey>
+    <bcf:citekey order="15" intorder="1">caillet2024drive</bcf:citekey>
+    <bcf:citekey order="16" intorder="1">dick2024force</bcf:citekey>
+    <bcf:citekey order="17" intorder="1">dick2024force</bcf:citekey>
+    <bcf:citekey order="18" intorder="1">sena2026emg</bcf:citekey>
+    <bcf:citekey order="19" intorder="1">caillet2024drive</bcf:citekey>
+    <bcf:citekey order="20" intorder="1">campanini2022semg</bcf:citekey>
+    <bcf:citekey order="21" intorder="1">fleming2021myoelectric</bcf:citekey>
     <bcf:citekey order="22" intorder="1">hood2022stair</bcf:citekey>
-    <bcf:citekey order="23" intorder="1">hunt2021shared</bcf:citekey>
-    <bcf:citekey order="24" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="25" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="26" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="27" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="28" intorder="1">hood2022stair</bcf:citekey>
-    <bcf:citekey order="29" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="30" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="31" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="32" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="33" intorder="1">murray2022sono</bcf:citekey>
-    <bcf:citekey order="34" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="35" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="36" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="37" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="38" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="39" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="23" intorder="1">mazon2022imu</bcf:citekey>
+    <bcf:citekey order="24" intorder="1">burov2022stumble</bcf:citekey>
+    <bcf:citekey order="25" intorder="1">fleming2021myoelectric</bcf:citekey>
+    <bcf:citekey order="26" intorder="1">barberi2023emg</bcf:citekey>
+    <bcf:citekey order="27" intorder="1">cimolato2022emg</bcf:citekey>
+    <bcf:citekey order="28" intorder="1">hunt2021shared</bcf:citekey>
+    <bcf:citekey order="29" intorder="1">henderson2023tmr</bcf:citekey>
+    <bcf:citekey order="30" intorder="1">barberi2023emg</bcf:citekey>
+    <bcf:citekey order="31" intorder="1">hood2022stair</bcf:citekey>
+    <bcf:citekey order="32" intorder="1">mazon2022imu</bcf:citekey>
+    <bcf:citekey order="33" intorder="1">hunt2021shared</bcf:citekey>
+    <bcf:citekey order="34" intorder="1">barberi2023emg</bcf:citekey>
+    <bcf:citekey order="35" intorder="1">henderson2023tmr</bcf:citekey>
+    <bcf:citekey order="36" intorder="1">cortino2022stair</bcf:citekey>
+    <bcf:citekey order="37" intorder="1">hood2022stair</bcf:citekey>
+    <bcf:citekey order="38" intorder="1">hood2022stair</bcf:citekey>
+    <bcf:citekey order="39" intorder="1">hunt2021shared</bcf:citekey>
     <bcf:citekey order="40" intorder="1">creveling2023stair</bcf:citekey>
     <bcf:citekey order="41" intorder="1">creveling2023stair</bcf:citekey>
     <bcf:citekey order="42" intorder="1">creveling2023stair</bcf:citekey>
     <bcf:citekey order="43" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="44" intorder="1">ionin2026hybrid</bcf:citekey>
+    <bcf:citekey order="44" intorder="1">hood2022stair</bcf:citekey>
     <bcf:citekey order="45" intorder="1">creveling2023stair</bcf:citekey>
-    <bcf:citekey order="46" intorder="1">hood2022stair</bcf:citekey>
-    <bcf:citekey order="47" intorder="1">ionin2026hybrid</bcf:citekey>
-    <bcf:citekey order="48" intorder="1">ionin2026hybrid</bcf:citekey>
+    <bcf:citekey order="46" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="47" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="48" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="49" intorder="1">murray2022sono</bcf:citekey>
+    <bcf:citekey order="50" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="51" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="52" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="53" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="54" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="55" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="56" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="57" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="58" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="59" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="60" intorder="1">ionin2026hybrid</bcf:citekey>
+    <bcf:citekey order="61" intorder="1">creveling2023stair</bcf:citekey>
+    <bcf:citekey order="62" intorder="1">hood2022stair</bcf:citekey>
+    <bcf:citekey order="63" intorder="1">ionin2026hybrid</bcf:citekey>
+    <bcf:citekey order="64" intorder="1">ionin2026hybrid</bcf:citekey>
   </bcf:section>
   <!-- SORTING TEMPLATES -->
   <bcf:sortingtemplate name="none">
